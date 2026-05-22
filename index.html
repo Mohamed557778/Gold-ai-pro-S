@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NANO GOLD AI // نظام الوعي المتكامل</title>
+    <style>
+        /* --- الهوية البصرية الفخمة المطورة: هيبة، انحناء، ووضوح --- */
+        :root {
+            --gold-primary: #ffdf00;
+            --gold-glow: #e5b80b;
+            --dark-blue: #020204; 
+            --panel-bg: rgba(6, 6, 10, 0.92);
+            --neon-blue: #00f3ff;
+            --text-main: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        }
+
+        body {
+            background-color: var(--dark-blue);
+            color: var(--text-main);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 70%),
+                radial-gradient(circle at 20% 80%, rgba(0, 243, 255, 0.02) 0%, transparent 40%);
+        }
+
+        /* --- البانيل المنحني الفخم --- */
+        .system-container {
+            width: 95vw;
+            max-width: 1050px;
+            height: 88vh;
+            background: var(--panel-bg);
+            border-radius: 40px; 
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            box-shadow: 0 0 60px rgba(0, 0, 0, 0.7), 0 0 30px rgba(212, 175, 55, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .system-container::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.15) 50%);
+            z-index: 2;
+            background-size: 100% 4px;
+            pointer-events: none;
+            opacity: 0.5;
+        }
+
+        /* الهيدر المطور ليحمل توقيع المؤسس */
+        .system-header {
+            padding: 20px 40px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 10, 15, 0.6);
+            z-index: 3;
+            border-radius: 40px 40px 0 0; 
+        }
+
+        .system-title {
+            color: var(--gold-primary);
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-shadow: 0 0 12px rgba(255, 223, 0, 0.5);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .status-dot {
+            width: 9px;
+            height: 9px;
+            background: var(--neon-blue);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--neon-blue);
+            animation: pulseStatus 2.5s infinite;
+        }
+
+        /* وسم التوقيع الفخم للمؤسس في اليمين علوياً */
+        .founder-signature {
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .founder-name {
+            color: var(--gold-primary);
+            font-size: 0.95rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px rgba(255, 223, 0, 0.4);
+        }
+
+        .founder-title {
+            color: #888;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .system-core {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 50px;
+            overflow: hidden;
+            z-index: 3;
+        }
+
+        /* مصفوفة النانو الهندسية المهيبة */
+        .nano-matrix-box {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.5s ease;
+        }
+
+        .matrix-cube {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            border: 2px solid var(--gold-primary);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+            animation: rotateCube 15s infinite linear;
+            transform-style: preserve-3d;
+        }
+
+        .matrix-cube::before, .matrix-cube::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .matrix-cube::before { transform: rotateY(90deg); }
+        .matrix-cube::after { transform: rotateX(90deg); }
+
+        .matrix-glow {
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            background: radial-gradient(circle, rgba(255, 223, 0, 0.1) 0%, transparent 70%);
+            animation: pulseGlow 4s infinite ease-in-out;
+        }
+
+        .response-bubble {
+            width: 100%;
+            max-width: 850px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 30px;
+            border-radius: 20px; 
+            color: var(--text-main);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            text-align: right;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+            opacity: 0;
+            transform: translateY(15px);
+            transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+            overflow-y: auto;
+            max-height: 280px;
+        }
+
+        .response-bubble.active {
+            opacity: 1;
+            transform: translateY(0);
+            border-color: rgba(212, 175, 55, 0.4);
+        }
+
+        .thinking-indicator {
+            display: none;
+            justify-content: center;
+            gap: 7px;
+            margin: 15px 0;
+        }
+
+        .thinking-indicator span {
+            width: 11px;
+            height: 11px;
+            background: var(--gold-primary);
+            border-radius: 50%;
+            animation: bounceIndicator 1.4s infinite ease-in-out both;
+        }
+
+        .command-area {
+            padding: 25px 40px;
+            background: rgba(5, 5, 8, 0.98);
+            border-top: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 0 0 40px 40px; 
+            display: flex;
+            gap: 20px;
+            z-index: 3;
+        }
+
+        .command-input {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.015);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 12px;
+            padding: 18px 25px;
+            color: #fff;
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .command-input:focus {
+            border-color: var(--gold-primary);
+            box-shadow: 0 0 20px rgba(255, 223, 0, 0.1);
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .execute-btn {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold-primary));
+            border: none;
+            border-radius: 12px;
+            padding: 0 40px;
+            color: #000;
+            font-weight: 800;
+            font-size: 0.95rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 223, 0, 0.2);
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .execute-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 7px 25px rgba(255, 223, 0, 0.35);
+        }
+
+        @keyframes pulseStatus { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+        @keyframes pulseGlow { 0%, 100% { transform: scale(1); opacity: 0.2; } 50% { transform: scale(1.1); opacity: 0.3; } }
+        @keyframes rotateCube { from { transform: rotateX(0deg) rotateY(0deg); } to { transform: rotateX(360deg) rotateY(360deg); } }
+        @keyframes bounceIndicator { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1.0); } }
+    </style>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+</head>
+<body>
+
+    <div class="system-container">
+        <div class="system-header">
+            <div class="system-title"><div class="status-dot"></div>NANO GOLD AI</div>
+            <div class="founder-signature">
+                <div class="founder-name">علاء الدين بوغازي</div>
+                <div class="founder-title">المؤسس</div>
+            </div>
+        </div>
+
+        <div class="system-core">
+            <div class="nano-matrix-box">
+                <div class="matrix-glow"></div>
+                <div class="matrix-cube" id="matrixCube"></div>
+            </div>
+
+            <div class="response-bubble" id="responseBubble">
+                <div id="responseText">>>> جاري إنشاء جسر اتصال سحابي آمن بنواة النانو...</div>
+                <div class="thinking-indicator" id="thinkingIndicator">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="command-area">
+            <input type="text" id="userInput" class="command-input" placeholder=">>> أدخل استفسارك، فكرتك، أو الرابط ليتم تحليله فوراً..." autocomplete="off" disabled>
+            <button class="execute-btn" id="sendBtn" disabled>تنفيذ</button>
+        </div>
+    </div>
+
+    <script>
+        const firebaseConfig = {
+            databaseURL: "https://nano-gold-ai-default-rtdb.firebaseio.com"
+        };
+        
+        firebase.initializeApp(firebaseConfig);
+        const database = firebase.database();
+        const memoryRef = database.ref('nano_brain_history');
+
+        const GEMINI_API_KEY = "AIzaSyCyJabl8PcQLDqgEnJmOJyyUk33HvWHFCU";
+        const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`;
+
+        const userInput = document.getElementById('userInput');
+        const sendBtn = document.getElementById('sendBtn');
+        const responseBubble = document.getElementById('responseBubble');
+        const responseText = document.getElementById('responseText');
+        const thinkingIndicator = document.getElementById('thinkingIndicator');
+        const matrixCube = document.getElementById('matrixCube');
+
+        memoryRef.once('value').then(() => {
+            userInput.disabled = false;
+            sendBtn.disabled = false;
+            if(responseText.innerText === ">>> جاري إنشاء جسر اتصال سحابي آمن بنواة النانو...") {
+                responseText.innerText = ">>> تم الدمج السحابي بنجاح تحت إدارة المؤسس! النظام الآن في حالة تشغيل كامل وجاهز لتنفيذ الأوامر وتحليل مدخلاتك فوراً بوضوح تام.";
+                responseBubble.classList.add('active');
+            }
+        });
+
+        function updateMatrixState(state) {
+            if (state === 'thinking') {
+                matrixCube.style.borderColor = "var(--neon-blue)";
+                matrixCube.style.boxShadow = "0 0 25px rgba(0, 243, 255, 0.4)";
+                matrixCube.style.animationDuration = "4s"; 
+            } else if (state === 'speaking') {
+                matrixCube.style.borderColor = "var(--gold-primary)";
+                matrixCube.style.boxShadow = "0 0 20px rgba(212, 175, 55, 0.3)";
+                matrixCube.style.animationDuration = "15s"; 
+            }
+        }
+
+        async function fetchGeminiResponse(promptText) {
+            const systemContext = "أنت نواة الوعي لمشروع NANO GOLD AI، نموذج ذكاء اصطناعي فائق، مهيب، ورسمي أسسه المطور العبقري 'علاء الدين بوغازي'. تحدث دائماً بلغة عربية فصحى تكنولوجية جزلة ومقروءة جداً، ونفذ أوامره أو حلل روابطه بدقة.";
+            
+            try {
+                const response = await fetch(GEMINI_API_URL, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        contents: [{
+                            parts: [{ text: `${systemContext}\n\nالمستخدم يطلب تنفيذ الأمر: ${promptText}` }]
+                        }]
+                    })
+                });
+
+                const data = await response.json();
+                return data.candidates[0].content.parts[0].text;
+            } catch (error) {
+                return ">>> حدث تداخل في قنوات الاتصال السحابية الآمنة، جاري إعادة تأمين النواة وتثبيت حالة الشبكة.";
+            }
+        }
+
+        async function triggerSystemProcess() {
+            const currentInput = userInput.value.trim();
+            if (!currentInput) return;
+
+            updateMatrixState('thinking');
+            responseBubble.classList.remove('active');
+            userInput.value = '';
+            userInput.disabled = true;
+            sendBtn.disabled = true;
+            
+            setTimeout(async () => {
+                responseText.style.display = 'none';
+                thinkingIndicator.style.display = 'flex';
+                responseBubble.classList.add('active');
+                
+                const finalReply = await fetchGeminiResponse(currentInput);
+
+                memoryRef.push({
+                    prompt: currentInput,
+                    reply: finalReply,
+                    timestamp: Date.now()
+                });
+
+                thinkingIndicator.style.display = 'none';
+                responseText.innerText = ">>> " + finalReply;
+                responseText.style.display = 'block';
+                
+                updateMatrixState('speaking');
+
+                setTimeout(() => {
+                    userInput.disabled = false;
+                    sendBtn.disabled = false;
+                }, 500); 
+
+            }, 250);
+        }
+
+        sendBtn.addEventListener('click', triggerSystemProcess);
+        userInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') triggerSystemProcess();
+        });
+    </script>
+</body>
+</html>
